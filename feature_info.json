@@ -1,0 +1,33 @@
+{
+    "features": [
+        "Age",
+        "Tumor Size",
+        "Regional Node Positive",
+        "Regional Node Examined",
+        "Race",
+        "Marital Status",
+        "T Stage",
+        "N Stage",
+        "differentiate",
+        "Grade",
+        "Estrogen Status",
+        "Progesterone Status"
+    ],
+    "num_cols": [
+        "Age",
+        "Tumor Size",
+        "Regional Node Positive",
+        "Regional Node Examined"
+    ],
+    "cat_cols": [
+        "Race",
+        "Marital Status",
+        "T Stage",
+        "N Stage",
+        "differentiate",
+        "Grade",
+        "Estrogen Status",
+        "Progesterone Status"
+    ],
+    "threshold": 0.37
+}
